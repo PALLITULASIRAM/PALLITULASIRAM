@@ -63,50 +63,35 @@
 
 ## 📚 Featured Projects
 
-### ⚡ AI Energy Oracle (React + Vite)
-AI-powered energy analytics dashboard using **React, Vite, Tailwind CSS**
+## TrustIQ AI
+Secure and verifiable enterprise AI assistant using **React, TypeScript, Supabase, FastAPI, LangGraph**
 
-- 🔥 Circular progress indicators  
-- 📊 Chart.js data visualization  
-- 🤖 Gemini AI integration  
-- 🔐 Login + dashboard system  
-- 📱 Responsive glassmorphism UI  
+- 🤖 Multi-agent RAG pipeline with cited answers
+- 🔎 Hybrid search (pgvector + keyword) with re-ranking
+- 📊 Explainable confidence scoring and evidence highlighting
+- ⚠️ Contradiction detection across documents
+- 🔐 Role-based access control + Row Level Security
+- ✅ Human-in-the-loop ticket approval workflow
 
-### 🧬 Genotype-to-Personality (Explainable ML)
+## Intelligent SOC Assistant
+Security operations dashboard using **React, TypeScript, Supabase, PostgreSQL, Deno**
 
-Explainable Machine Learning framework to predict personality traits from genetic SNP data using Random Forest, SHAP, Streamlit
+- 🛡️ Six-rule detection engine mapped to MITRE ATT&CK
+- 📈 Z-score anomaly scoring and explainable risk levels
+- 🌐 Threat-intelligence (IOC) enrichment
+- 🗂️ Incident workflow with analyst notes and audit timeline
+- 🤖 AI incident briefings (LLM with rule-based fallback)
+- 📄 Offline PDF reports and a custom SVG dashboard
 
-- 🧠 Predicts personality traits based on Big Five model  
-- 🌳 Random Forest model for accurate classification  
-- 🔍 SHAP Explainable AI for feature importance & interpretation  
-- 📊 Interactive visualizations using Streamlit  
-- ⚙️ End-to-end pipeline (data simulation → preprocessing → model optimization)
+## LifeOS
+AI-powered personal life management platform using **React, TypeScript, Supabase, Tailwind CSS**
 
-
----
-
-## 📄 Publications
-
-### 🧬 Genotype-to-Personality: An Explainable Machine Learning Framework Using Simulated SNP Data
-
-- 📍 Presented at IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)  
-- 📚 Published in IEEE Xplore Digital Library
-- 📅 Publication Date: March 26, 2026  
-- 🎤 Type: Paper Presentation  
-- 🔬 Focus: Predicting personality traits using SNP data with Explainable AI techniques (Random Forest + SHAP)  
-
----
-
-
-
-
-## 🔥 GitHub Streak:
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PALLITULASIRAM&theme=radical&hide_border=true"/>
-</p>
-
----
-
+- 🤖 Seven-agent assistant with an intent router
+- ✅ Confirm-before-create actions for tasks, reminders and expenses
+- 🔮 Predictions: delay risk, productive hours, workload verdicts
+- 📚 Document search with PostgreSQL full-text indexing
+- 🔐 Login + per-user data isolation with Row Level Security
+- 📊 Recharts dashboards, PDF reports and CSV export
 
 ## 🌐 Connect with Me:
 <p align="left">
