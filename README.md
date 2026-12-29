@@ -5,7 +5,7 @@
 ## 🧑‍💻 About Me:
 - 💻 Strong in Python, SQL, LLM, RAG, Langraph, Typescript  
 - 🌱 Currently learning Software Engineering and AI Architecture  
-- 🤖 Passionate about AIML 
+- 🤖 Passionate about Learning and Implementing
 - 📈 Focused on building scalable real-world solutions  
 - 📫 [LinkedIn](https://www.linkedin.com/in/tulasi-ram-54029a24b) | [Email](mailto:tulasiram162004@gmail.com)
 
