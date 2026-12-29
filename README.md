@@ -93,6 +93,19 @@ AI-powered personal life management platform using **React, TypeScript, Supabase
 - 🔐 Login + per-user data isolation with Row Level Security
 - 📊 Recharts dashboards, PDF reports and CSV export
 
+## Queueless
+Smart queue management platform using **React, TypeScript, Supabase, Tailwind CSS**
+
+- 🤖 Custom gradient-boosted ML model for wait-time prediction (built from scratch)
+- 📊 MAE, RMSE and R² model evaluation dashboard
+- 🧭 Smart center recommendation by wait, distance and capacity
+- 🚨 Priority queueing: emergency, disability, elderly, appointment, regular
+- 🛰️ Operations agent with evidence-based, one-click recommendations
+- 🗺️ Live floor map with what-if counter simulation
+- 🔔 Proactive alerts: turn approaching, leave-by time, delays
+- 🔐 Role-based login: customer, staff and admin dashboards
+- 🌗 Responsive light and dark UI with Leaflet maps
+
 ## 🌐 Connect with Me:
 <p align="left">
 <a href="(https://www.linkedin.com/in/tulasi-ram-54029a24b)">
