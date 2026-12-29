@@ -3,10 +3,10 @@
 ---
 
 ## 🧑‍💻 About Me:
-- 💻 Strong in Python, SQL, LLM, RAG, Langraph, Typescript**  
-- 🌱 Currently learning **Software Engineering and AI Architecture **  
-- 🤖 Passionate about **AIML**  
-- 📈 Focused on building **scalable real-world solutions**  
+- 💻 Strong in Python, SQL, LLM, RAG, Langraph, Typescript  
+- 🌱 Currently learning Software Engineering and AI Architecture  
+- 🤖 Passionate about AIML 
+- 📈 Focused on building scalable real-world solutions  
 - 🏆 Football tournament winner | NSS Member  
 - 📫 [LinkedIn](https://www.linkedin.com/in/tulasi-ram-54029a24b) | [Email](mailto:tulasiram162004@gmail.com)
 
@@ -77,7 +77,7 @@ AI-powered energy analytics dashboard using **React, Vite, Tailwind CSS**
 
 ### 🧬 Genotype-to-Personality (Explainable ML)
 
-Explainable Machine Learning framework to predict personality traits from genetic SNP data using **Random Forest, SHAP, Streamlit**
+Explainable Machine Learning framework to predict personality traits from genetic SNP data using Random Forest, SHAP, Streamlit
 
 - 🧠 Predicts personality traits based on Big Five model  
 - 🌳 Random Forest model for accurate classification  
@@ -85,15 +85,6 @@ Explainable Machine Learning framework to predict personality traits from geneti
 - 📊 Interactive visualizations using Streamlit  
 - ⚙️ End-to-end pipeline (data simulation → preprocessing → model optimization)
 
-### 📚 Study Group Finder & Collaboration Platform
-
-Full-stack collaboration platform built using **React, Spring Boot, MySQL**
-
-- 🔐 Secure authentication using JWT & Spring Security  
-- 👥 User profiles, course management & peer discovery  
-- 🖼️ Image upload support for enhanced user interaction  
-- 📧 Email notification system for real-time updates  
-- ⚙️ Scalable full-stack architecture with REST APIs
 
 ---
 
@@ -101,8 +92,8 @@ Full-stack collaboration platform built using **React, Spring Boot, MySQL**
 
 ### 🧬 Genotype-to-Personality: An Explainable Machine Learning Framework Using Simulated SNP Data
 
-- 📍 Presented at **IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)**  
-- 📚 Published in **IEEE Xplore Digital Library**  
+- 📍 Presented at IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)  
+- 📚 Published in IEEE Xplore Digital Library
 - 📅 Publication Date: March 26, 2026  
 - 🎤 Type: Paper Presentation  
 - 🔬 Focus: Predicting personality traits using SNP data with Explainable AI techniques (Random Forest + SHAP)  
