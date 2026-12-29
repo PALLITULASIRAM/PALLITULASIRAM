@@ -7,7 +7,6 @@
 - 🌱 Currently learning Software Engineering and AI Architecture  
 - 🤖 Passionate about AIML 
 - 📈 Focused on building scalable real-world solutions  
-- 🏆 Football tournament winner | NSS Member  
 - 📫 [LinkedIn](https://www.linkedin.com/in/tulasi-ram-54029a24b) | [Email](mailto:tulasiram162004@gmail.com)
 
 ---
